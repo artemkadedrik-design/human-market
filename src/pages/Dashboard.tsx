@@ -1,5 +1,5 @@
 import { Link, Navigate, useParams } from 'react-router-dom'
-import { Bell, Heart, History, LayoutDashboard, MessageSquare, Package, Sparkles, User } from 'lucide-react'
+import { Bell, Heart, History, LayoutDashboard, MessageSquare, Package, Sparkles, User as UserIcon } from 'lucide-react'
 import type { ComponentType } from 'react'
 import type { User } from '../types'
 import { useStore } from '../lib/store'
@@ -16,7 +16,7 @@ import ActivityTab from './dashboard/ActivityTab'
 
 const TABS: { id: string; label: string; icon: typeof Bell; component: ComponentType<{ me: User }> }[] = [
   { id: 'overview', label: 'Overview', icon: LayoutDashboard, component: Overview },
-  { id: 'profile', label: 'Profile & skills', icon: User, component: ProfileTab },
+  { id: 'profile', label: 'Profile & skills', icon: UserIcon, component: ProfileTab },
   { id: 'services', label: 'My services', icon: Sparkles, component: ServicesTab },
   { id: 'orders', label: 'Orders', icon: Package, component: OrdersTab },
   { id: 'favorites', label: 'Favourites', icon: Heart, component: FavoritesTab },
